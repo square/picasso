@@ -21,8 +21,6 @@ jobs:
         uses: actions/checkout@v4.4.0
         with:
           lfs: true
-      - name: Verify actions.lock
-        uses: github/gh-actions-lock@verify/v0.5.1
 
       - name: Configure JDK
         uses: actions/setup-java@v4.9.1

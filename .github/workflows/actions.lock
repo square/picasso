@@ -7,12 +7,14 @@ workflows:
         - 'actions/checkout@v4.4.0'
         - 'actions/setup-java@v4.9.1'
         - 'actions/upload-artifact@v4.6.2'
-        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'gradle/actions@v3.5.0'
         - 'reactivecircus/android-emulator-runner@v2.38.0'
     '.github/workflows/release.yaml':
         - 'actions/checkout@v4.4.0'
         - 'actions/setup-java@v4.9.1'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v4.4.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v4.4.0':
         ref: 'v4.4.0'
