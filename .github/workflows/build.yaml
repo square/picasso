@@ -32,6 +32,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v3.5.0
         with:
           validate-wrappers: true
+          cache-disabled: true
 
       - name: Run Tests
         run: ./gradlew check picasso-paparazzi-sample:verifyPaparazziDebug
@@ -66,6 +67,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v3.5.0
         with:
           validate-wrappers: true
+          cache-disabled: true
 
       - run: ./gradlew assembleAndroidTest
 
